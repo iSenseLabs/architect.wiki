@@ -1,5 +1,5 @@
 [Home](https://github.com/iSenseLabs/architect/wiki)  
 [Installation](https://github.com/iSenseLabs/architect/wiki/Installation)  
-[Concepts](...)  
-[Usages](...)  
-[FAQs](...)  
+[Concepts](https://github.com/iSenseLabs/architect/wiki/Concepts)  
+[Usages](https://github.com/iSenseLabs/architect/wiki/Usages)  
+[FAQs](https://github.com/iSenseLabs/architect/wiki/FAQs)  
