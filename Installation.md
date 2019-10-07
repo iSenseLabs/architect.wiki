@@ -10,12 +10,12 @@
 Download package from [Release](https://github.com/iSenseLabs/architect/releases) page.
 
 #### Step 2
-Upload through OpenCart admin extension installer.
+Upload module package that match your OpenCart version through OpenCart admin extension installer.
 
 #### Step 3
-At OpenCart admin Modification page to apply Architect ocmod file.
+At OpenCart admin Modification page, click `Refresh` to apply Architect ocmod file.
 
 #### Step 4
-At OpenCart admin module list page, install Architect.
+At OpenCart admin Module list page, install Architect.
 
-At this stage you are ready to use Architect, proceed with [usages](..) or spend bit time to understand Architect [concept](...).
+At this stage you are ready to use Architect, proceed with [usages](https://github.com/iSenseLabs/architect/wiki/Usages) or spend bit time to understand Architect [concepts](https://github.com/iSenseLabs/architect/wiki/Concepts).
