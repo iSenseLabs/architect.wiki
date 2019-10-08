@@ -2,7 +2,7 @@
 
 When you visit the module setting, you will see the module dashboard which have the Manage and Help tabs.
 
-You can start to insert new sub-module with Insert button on the top right; once saved, the module list will show up at Manage tab.
+You can start to insert new sub-module with **Insert** button on the top right; once saved, the module list will show up at Manage tab.
 
 ## Sub-module Form
 
@@ -10,16 +10,23 @@ You can start to insert new sub-module with Insert button on the top right; once
   <img src="img/architect_interface.png" alt="OpenCart architect interface">
 </p>
 
-## Setting
+### Setting
+...
 
-## Controller
+### Controller
+...
 
-## Model
+### Model
+...
 
-## Template
+### Template
+...
 
-## Modification
+### Modification
+...
 
-## Event
+### Event
+...
 
-## Options
+### Options
+...
