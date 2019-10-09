@@ -1,3 +1,12 @@
+**Table of Contents**
+* [System Reequirement](#system-requirement)
+* [Version](#version)
+* Installation
+    * [Extension Installer](#extension-installer)
+    * [Manual Installation](#manual-installation)
+
+***
+
 :warning: If your OpenCart is not a fresh installation, files and database backup is highly recommended.
 
 ### System Requirement
