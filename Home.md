@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="250" height="250" src="wiki/img/architect_logo.png" alt="Architect OpenCart logo">
+  <img width="150" height="150" src="wiki/img/architect_logo.png" alt="Architect OpenCart logo">
 </p>
 
 > OpenCart extension prototyping tool; rapid extension development.
