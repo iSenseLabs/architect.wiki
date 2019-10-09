@@ -21,7 +21,7 @@ Choose the correct package for your OpenCart version
 
 ## Installation
 
-> **Important:** If your OpenCart is not a fresh installation, files and database backup is highly recommended.
+> **Important:**<br/>If your OpenCart is not a fresh installation, files and database backup is highly recommended.
 
 ### Extension Installer
 
