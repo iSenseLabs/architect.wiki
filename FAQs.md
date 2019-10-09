@@ -1,4 +1,4 @@
-Table of Contents
+**Table of Contents**
 * [Error: Unable to save sub-module files](#error-unable-to-save-sub-module-files)
 * [Modification not working](#modification-not-working)
 * [Events not working](#events-not-working)
