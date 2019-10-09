@@ -7,8 +7,6 @@
 
 ***
 
-:warning: If your OpenCart is not a fresh installation, files and database backup is highly recommended.
-
 ### System Requirement
 - OpenCart 2.x, 3.x
 - PHP 5.6+
@@ -22,6 +20,8 @@ Choose the correct package for your OpenCart version
   - Codes OpenCart 2.3: https://github.com/iSenseLabs/architect/tree/oc2x/oc23
 
 ## Installation
+
+> **Important:** If your OpenCart is not a fresh installation, files and database backup is highly recommended.
 
 ### Extension Installer
 
