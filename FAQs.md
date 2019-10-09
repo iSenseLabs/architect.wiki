@@ -3,14 +3,14 @@ Table of Contents
 * [Modification not working](#modification-not-working)
 * [Events not working](#events-not-working)
 
+***
+
 #### Error: Unable to save sub-module files
 This issue happen because module unable to save editor content as file at destination folder. Make sure following folder is writable:
 - `catalog/controller/extension/architect/`
 - `catalog/controller/extension/architect/event/`
 - `catalog/model/extension/architect/`
 - `catalog/view/theme/default/template/extension/architect/`
-
-***
 
 #### Modification not working
 Possible solution:
