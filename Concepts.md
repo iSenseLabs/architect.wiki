@@ -1,3 +1,11 @@
+**Table of Contents**
+
+* [How it Works](#how-it-works)
+* [On Save](#on-save)
+* [Codetags](#codetags)
+
+***
+
 ## How it Works
 
 Architect provide editor to cover OpenCart MVC-ME (_Model View Controller - Modification Event_) in one sub-module; with access to all OpenCart API similiar to regular extension.
