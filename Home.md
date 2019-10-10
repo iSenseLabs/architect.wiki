@@ -2,8 +2,6 @@
   <img width="150" height="150" src="wiki/img/architect_logo.png" alt="Architect OpenCart logo">
 </p>
 
-> OpenCart extension prototyping tool; rapid extension development.
-
 ### Installation
 
 * [System Requirement](#system-requirement)
