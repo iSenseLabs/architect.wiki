@@ -4,7 +4,7 @@
 
 ### Installation
 
-* [System Requirement](#system-requirement)
+* [System Requirement](Installation#system-requirement)
 * [Version](#version)
 * [Installation](#installation)
     * [Extension Installer](#extension-installer)
