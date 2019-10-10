@@ -5,31 +5,31 @@
 ### Installation
 
 * [System Requirement](Installation#system-requirement)
-* [Version](#version)
-* [Installation](#installation)
-    * [Extension Installer](#extension-installer)
-    * [Manual Installation](#manual-installation)
+* [Version](Installation#version)
+* [Installation](Installation#installation)
+    * [Extension Installer](Installation#extension-installer)
+    * [Manual Installation](Installation#manual-installation)
 
 ### Concepts
 
-* [How it Works](#how-it-works)
-* [On Save](#on-save)
-* [Codetags](#codetags)
+* [How it Works](Concepts#how-it-works)
+* [On Save](Concepts#on-save)
+* [Codetags](Concepts#codetags)
 
 ### Usages
 
-* [Dashboard](#dashboard)
-* [Sub-module Form](#sub-module-form)
-    * [General](#general)
-    * [Controller](#controller)
-    * [Model](#model)
-    * [Template](#template)
-    * [Modification](#modification)
-    * [Event](#event)
-    * [Options](#options)
+* [Dashboard](Usages#dashboard)
+* [Sub-module Form](Usages#sub-module-form)
+    * [General](Usages#general)
+    * [Controller](Usages#controller)
+    * [Model](Usages#model)
+    * [Template](Usages#template)
+    * [Modification](Usages#modification)
+    * [Event](Usages#event)
+    * [Options](Usages#options)
 
 ### FAQs
 
-* [Error: Unable to save sub-module files](#error-unable-to-save-sub-module-files)
-* [Modification not working](#modification-not-working)
-* [Events not working](#events-not-working)
+* [Error: Unable to save sub-module files](FAQs#error-unable-to-save-sub-module-files)
+* [Modification not working](FAQs#modification-not-working)
+* [Events not working](FAQs#events-not-working)
