@@ -18,7 +18,15 @@
 
 ### Usages
 
-...
+* [Dashboard](#dashboard)
+* [Sub-module Form](#sub-module-form)
+    * [General](#general)
+    * [Controller](#controller)
+    * [Model](#model)
+    * [Template](#template)
+    * [Modification](#modification)
+    * [Event](#event)
+    * [Options](#options)
 
 ### FAQs
 
