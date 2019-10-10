@@ -107,6 +107,7 @@ class {model_class} extends Model
 - Example of _OcMod_ code with [codetags](https://github.com/iSenseLabs/architect/wiki/Concepts#codetags) placement.
 
 ```xml
+<?xml version="1.0" encoding="utf-8"?>
 <modification>
     <name>{ocmod_name}</name>
     <version>1.0</version>
