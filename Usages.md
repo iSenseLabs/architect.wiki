@@ -24,9 +24,11 @@ You can start to insert new sub-module with **Insert** button on the top right; 
   <img src="img/architect_interface.png" alt="OpenCart architect interface">
 </p>
 
+> **Note:** The OpenCart API syntax used in the editor might be different depend on your OpenCart version.
+
 ### General
 - **Name**, required sub-module name.
-- **Note**, notes only show up at sub-module listing.
+- **Note**,  only show up at sub-module listing.
 - **Editor**, control the editor visibility.
 - **Status**, sub-module status.
 
@@ -54,7 +56,6 @@ class {controller_class} extends Controller
     }
 }
 ```
-> **Note:** The code API used in the editor might be different depend on your OpenCart version.
 
 ### Model
 
