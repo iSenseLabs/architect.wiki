@@ -8,7 +8,7 @@
     * [Template](#template)
     * [Modification](#modification)
     * [Event](#event)
-    * [options](#options)
+    * [Options](#options)
 
 ***
 
