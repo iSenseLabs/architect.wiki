@@ -1,8 +1,8 @@
 **Table of Contents**
 
-* [System Reequirement](#system-requirement)
+* [System Requirement](#system-requirement)
 * [Version](#version)
-* Installation
+* [Installation](#installation)
     * [Extension Installer](#extension-installer)
     * [Manual Installation](#manual-installation)
 
