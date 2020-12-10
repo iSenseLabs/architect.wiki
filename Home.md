@@ -19,13 +19,14 @@
 ### Usages
 
 * [Dashboard](Usages#dashboard)
-* [Sub-module Form](Usages#sub-module-form)
+* [Sub-module Editor](Usages#sub-module-editor)
     * [General](Usages#general)
     * [Controller](Usages#controller)
     * [Model](Usages#model)
     * [Template](Usages#template)
     * [Modification](Usages#modification)
     * [Event](Usages#event)
+    * [Admin Controller](Usages#admin-controller)
     * [Options](Usages#options)
 
 ### FAQs

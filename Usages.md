@@ -1,13 +1,14 @@
 **Table of Contents**
 
 * [Dashboard](#dashboard)
-* [Sub-module Form](#sub-module-form)
+* [Sub-module Editor](#sub-module-editor)
     * [General](#general)
     * [Controller](#controller)
     * [Model](#model)
     * [Template](#template)
     * [Modification](#modification)
     * [Event](#event)
+    * [Admin Controller](#admin-controller)
     * [Options](#options)
 
 ***
@@ -18,10 +19,10 @@ When you visit the module setting, you will see the module dashboard which have 
 
 You can start to insert new sub-module with **Insert** button on the top right; once saved, the module list will show up at Manage tab.
 
-## Sub-module Form
+## Sub-module Editor
 
 <p align="center">
-  <img src="img/architect_interface.png" alt="OpenCart architect interface">
+  <img src="img/architect_editor.png" alt="OpenCart architect editor interface">
 </p>
 
 > **Note:** The OpenCart API syntax used in the editor might be different depend on your OpenCart version.
@@ -45,8 +46,8 @@ You can start to insert new sub-module with **Insert** button on the top right; 
 <?php
 class {controller_class} extends Controller
 {
-    // $param contain all sub-module setting
-    public function index($param = array())
+    // $setting contain all sub-module setting
+    public function index($setting = array())
     {
         $data = array();
 
@@ -146,6 +147,34 @@ class {event_class} extends Controller
     }
 }
 
+```
+
+
+### Admin Controller
+
+- `Controller::index()` is default entry method when the sub-module assigned to page Layout (`Admin > Design > Layout`).
+- Example of _Admin Controller_ code with [codetags](https://github.com/iSenseLabs/architect/wiki/Concepts#codetags) placement.
+
+```php
+<?php
+class {admin_controller_class} extends Controller
+{
+    /**
+     * Executed everytime the sub-module saved
+     */
+    public function onSave($setting = array())
+    {
+        // Your code here..
+    }
+
+    /**
+     * Executed when sub-module deleted or Architect uninstalled
+     */
+    public function onDelete($setting = array())
+    {
+        // Your code here..
+    }
+}
 ```
 
 ### Options
