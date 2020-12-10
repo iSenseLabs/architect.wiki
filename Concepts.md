@@ -8,7 +8,7 @@
 
 ## How it Works
 
-Architect provide editor to cover OpenCart MVC-ME (_Model View Controller - Modification Event_) in one sub-module; with access to all OpenCart API similiar to regular extension.
+Architect provide editor to cover OpenCart MVC-ME (_Model View Controller - Modification Event_) in one sub-module; with access to all OpenCart API and work similar to regular extension.
 
 #### Admin
 
