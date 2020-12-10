@@ -58,4 +58,4 @@ Architect provide editor to cover OpenCart MVC-ME (_Model View Controller - Modi
 | {ocmod_code}              | `architect_arc101`
 | {event_class}             | ControllerExtensionArchitectEvent`arc101`
 | {event_path}              | extension/architect/event/`arc101`
-| {admin_controller_class}  | ControllerExtensionArchitectarc`arc101`
+| {admin_controller_class}  | ControllerExtensionArchitect`arc101`
