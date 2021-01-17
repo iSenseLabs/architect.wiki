@@ -1,0 +1,79 @@
+**Table of Contents**
+
+* [How to Use](#how-to-use)
+* [Creating Gists](#creating-gist)
+    * [Create a Sub-module](#create-a-sub-module)
+    * [Gist Package](#gist-package)
+
+***
+
+## How to Use
+
+<p align="center">
+  <img src="img/architect_gist.png" alt="OpenCart Architect">
+</p>
+
+Gist is an easy method to share Architect sub-modules with others. To use a gist, click the **Insert** button in the Gist collection table which will create a new sub-module with predefined tab content from the Gist package.
+
+## Creating Gists
+
+### Create a Sub-module
+
+The first step to create a gist is to provide a working sub-module to distibute.
+
+### Gist Package
+
+- Create a new file at system/config/architect/`my_gist_pack.arcgist.xml`. The file extension must be **.arcgist.xml** in order to be recognized by Architect.
+- Provide image for the Gist package with the same name of your gist file in PNG at image\architect\`my_gist_pack.png`
+- Gist package skeleten.
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<architect>
+    <name>My Gist Package</name>
+    <version>1.0.0</version>
+    <author>iSenseLabs</author>
+    <link>https://github.com/iSenseLabs/architect</link>
+
+    <note>Added to note input on creating sub-module.</note>
+    <description>Gist description, show up on the Gist list.</description>
+    <opencart>3.0.3.6, 3.0.3.3, ...</opencart>
+
+    <controller><![CDATA[
+// Controller tab content
+]]></controller>
+
+    <model><![CDATA[
+// Model tab content
+]]></model>
+
+    <template><![CDATA[
+// Template tab content
+]]></template>
+
+    <modification><![CDATA[
+// Modification tab content
+// Escape the `]]>` with `]]]]><![CDATA[>`
+]]></modification>
+
+    <event><![CDATA[
+// Event tab content
+]]></event>
+
+    <admin_controller><![CDATA[
+// Admin Controller tab content
+]]></admin_controller>
+
+    <option><![CDATA[
+// Options in JSON format
+{
+    "customer_group": 1,
+    "customer_group_ids": [0,1]
+}]]></option>
+</architect>
+
+```
+
+#### Important Notes
+- Architect Gist use one-to-one OpenCart compatibility check through `<opencart>` tags. You need to provide the list of exact OpenCart version supported by the gist or the package will not show up at Architect gist list.
+- Special case for the `<modification>` you need to escape `]]>` substring in CDATA section by replacing it with `]]]]><![CDATA[>`. Use system/config/architect/`alpha.arcgist.xml` as reference.

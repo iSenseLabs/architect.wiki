@@ -29,6 +29,12 @@
     * [Admin Controller](Usages#admin-controller)
     * [Options](Usages#options)
 
+### Gists
+* [How to Use](Gists#how-to-use)
+* [Creating Gists](Gists#creating-gist)
+    * [Create a Sub-module](#create-a-sub-module)
+    * [Gist Package](#gist-package)
+
 ### FAQs
 
 * [Error: Unable to save sub-module files](FAQs#error-unable-to-save-sub-module-files)

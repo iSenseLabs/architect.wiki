@@ -16,7 +16,7 @@ Architect provide editor to cover OpenCart MVC-ME (_Model View Controller - Modi
 - Each editor will be saved to respected file and database. See [On Save](#on-save) section for detailed information.
 - Sub-module have tab Options used to validate sub-module publish. This option **only** affecting `controller::index()`.
 - To help development, you can use [Codetags](#codetags) to represent OpenCart API which is unique to the sub-module like class name, model access etc.
-- Tab admin controller have special method `onSave()` and `onDelete` as a hook for sub-module action.
+- Tab admin controller have special method `onSave()` and `onDelete()` as an internal hook for sub-module action.
 
 #### Front
 

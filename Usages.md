@@ -15,7 +15,11 @@
 
 ## Dashboard
 
-When you visit the module setting, you will see the module dashboard which have the Manage and Help tabs.
+<p align="center">
+  <img src="img/architect_manage.png" alt="OpenCart Architect">
+</p>
+
+When you visit the module setting, you will see the module dashboard which have the Manage, Gist and Help tabs.
 
 You can start to insert new sub-module with **Insert** button on the top right; once saved, the module list will show up at Manage tab.
 
@@ -152,7 +156,7 @@ class {event_class} extends Controller
 
 ### Admin Controller
 
-- `Controller::index()` is default entry method when the sub-module assigned to page Layout (`Admin > Design > Layout`).
+- Have a special method `onSave()` and `onDelete()` as an internal hook for sub-module action.
 - Example of _Admin Controller_ code with [codetags](https://github.com/iSenseLabs/architect/wiki/Concepts#codetags) placement.
 
 ```php

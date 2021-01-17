@@ -2,4 +2,5 @@
 [Installation](https://github.com/iSenseLabs/architect/wiki/Installation)  
 [Concepts](https://github.com/iSenseLabs/architect/wiki/Concepts)  
 [Usages](https://github.com/iSenseLabs/architect/wiki/Usages)  
+[Gist](https://github.com/iSenseLabs/architect/wiki/Gists)  
 [FAQs](https://github.com/iSenseLabs/architect/wiki/FAQs)  

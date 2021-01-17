@@ -15,6 +15,7 @@ This issue happen because module unable to save editor content as file at destin
 
 #### Modification not working
 Possible solution:
+- Modification following sub-module status, check if sub-module is Enabled.
 - Refresh modification required to apply Modification tab content.
 - Make sure Modification code work for the OpenCart version you use.
 - Check and refer [Modification System](https://github.com/opencart/opencart/wiki/Modification-System) documentation.
