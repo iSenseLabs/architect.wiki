@@ -24,8 +24,8 @@ The first step to create a gist is to provide a working sub-module to distibute.
 ### Gist Package
 
 - Create a new file at system/config/architect/`my_gist_pack.arcgist.xml`. The file extension must be **.arcgist.xml** in order to be recognized by Architect.
-- Provide image for the Gist package with the same name of your gist file in PNG at image\architect\`my_gist_pack.png`
-- Gist package skeleten.
+- Provide image for the Gist package with the same name of your gist file in PNG at image/architect/`my_gist_pack.png`
+- Gist package template:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -71,9 +71,26 @@ The first step to create a gist is to provide a working sub-module to distibute.
     "customer_group_ids": [0,1]
 }]]></option>
 </architect>
-
 ```
 
 #### Important Notes
 - Architect Gist use one-to-one OpenCart compatibility check through `<opencart>` tags. You need to provide the list of exact OpenCart version supported by the gist or the package will not show up at Architect gist list.
 - Special case for the `<modification>` you need to escape `]]>` substring in CDATA section by replacing it with `]]]]><![CDATA[>`. Use system/config/architect/`alpha.arcgist.xml` as reference.
+
+``` xml
+<!-- Before -->
+<file path="admin/view/template/common/header.tpl">
+    <operation error="skip">
+        <search><![CDATA[<ul class="nav pull-right">]]]]><![CDATA[></search>
+        <add position="after"><![CDATA[<li><a href="#">Arc Test #{module_id}</a></li>]]></add>
+    </operation>
+</file>
+
+<!-- After -->
+<file path="admin/view/template/common/header.tpl">
+    <operation error="skip">
+        <search><![CDATA[<ul class="nav pull-right">]]]]><![CDATA[></search>
+        <add position="after"><![CDATA[<li><a href="#">Arc Test #{module_id}</a></li>]]]]><![CDATA[></add>
+    </operation>
+</file>
+```
