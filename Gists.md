@@ -81,7 +81,7 @@ The first step to create a gist is to provide a working sub-module to distibute.
 <!-- Before -->
 <file path="admin/view/template/common/header.tpl">
     <operation error="skip">
-        <search><![CDATA[<ul class="nav pull-right">]]]]><![CDATA[></search>
+        <search><![CDATA[<ul class="nav pull-right">]]></search>
         <add position="after"><![CDATA[<li><a href="#">Arc Test #{module_id}</a></li>]]></add>
     </operation>
 </file>
