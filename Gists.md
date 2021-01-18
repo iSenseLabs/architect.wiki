@@ -23,8 +23,8 @@ The first step to create a gist is to provide a working sub-module to distibute.
 
 ### Gist Package
 
-- Create a new file at system/config/architect/`my_gist_pack.arcgist.xml`. The file extension must be **.arcgist.xml** in order to be recognized by Architect.
-- Provide image for the Gist package with the same name of your gist file in PNG at image/architect/`my_gist_pack.png`
+- Create a new file at _**system/config/architect/**_`my_gist_pack.arcgist.xml`. The file extension must be **.arcgist.xml** in order to be recognized by Architect.
+- Provide image for the Gist package with the same name of your gist file in PNG at _**image/catalog/architect/**_`my_gist_pack.png`
 - Gist package template:
 
 ```xml
@@ -75,7 +75,7 @@ The first step to create a gist is to provide a working sub-module to distibute.
 
 #### Important Notes
 - Architect Gist use one-to-one OpenCart compatibility check through `<opencart>` tags. You need to provide the list of exact OpenCart version supported by the gist or the package will not show up at Architect gist list.
-- Special case for the `<modification>` you need to escape `]]>` substring in CDATA section by replacing it with `]]]]><![CDATA[>`. Use system/config/architect/`alpha.arcgist.xml` as reference.
+- Special case for the `<modification>` you need to escape `]]>` substring in CDATA section by replacing it with `]]]]><![CDATA[>`. See example below or you can use system/config/architect/`alpha.arcgist.xml` as reference.
 
 ``` xml
 <!-- Before -->
