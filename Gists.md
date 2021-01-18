@@ -74,8 +74,8 @@ The first step to create a gist is to provide a working sub-module to distibute.
 ```
 
 #### Important Notes
-- Architect Gist use one-to-one OpenCart compatibility check through `<opencart>` tags. You need to provide the list of exact OpenCart version supported by the gist or the package will not show up at Architect gist list.
-- Special case for the `<modification>` you need to escape `]]>` substring in CDATA section by replacing it with `]]]]><![CDATA[>`. See example below or you can use system/config/architect/`alpha.arcgist.xml` as reference.
+- Architect Gist use one-to-one OpenCart compatibility check through `<opencart>` tags. You need to provide the list of exact OpenCart versions supported by the gist or the package will not show up on the Architect Gist list.
+- Special case for the Modification tab content, you need to escape `]]>` substring in CDATA section by replacing it with `]]]]><![CDATA[>`. See the example below or you can use system/config/architect/`alpha.arcgist.xml` as reference.
 
 ``` xml
 <!-- Before -->
