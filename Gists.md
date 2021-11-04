@@ -2,7 +2,7 @@
 
 * [How to Use](#how-to-use)
 * [Creating Gists](#creating-gist)
-    * [Create a Sub-module](#create-a-sub-module)
+    * [Create a widget](#create-a-widget)
     * [Gist Package](#gist-package)
 
 ***
@@ -13,13 +13,13 @@
   <img src="img/architect_gist.png" alt="OpenCart Architect">
 </p>
 
-Gist is an easy method to share Architect sub-modules with others. To use a gist, click the **Insert** button in the Gist collection table which will create a new sub-module with predefined tab content from the Gist package.
+Gist is an easy method to share Architect widgets with others. To use a gist, click the **Insert** button in the Gist collection table which will create a new widget with predefined tab content from the Gist package.
 
 ## Creating Gists
 
-### Create a Sub-module
+### Create a Widget
 
-The first step to create a gist is to provide a working sub-module to distibute.
+The first step to create a gist is to provide a working widget to distibute.
 
 ### Gist Package
 
@@ -35,7 +35,7 @@ The first step to create a gist is to provide a working sub-module to distibute.
     <author>iSenseLabs</author>
     <link>https://github.com/iSenseLabs/architect</link>
 
-    <note>Added to note input on creating sub-module.</note>
+    <note>Added to note input on creating widget.</note>
     <description>Gist description, show up on the Gist list.</description>
     <opencart>3.0.3.6, 3.0.3.3, ...</opencart>
 

@@ -19,7 +19,7 @@
 ### Usages
 
 * [Dashboard](Usages#dashboard)
-* [Sub-module Editor](Usages#sub-module-editor)
+* [Widget Editor](Usages#widget-editor)
     * [General](Usages#general)
     * [Controller](Usages#controller)
     * [Model](Usages#model)
@@ -32,11 +32,11 @@
 ### Gists
 * [How to Use](Gists#how-to-use)
 * [Creating Gists](Gists#creating-gist)
-    * [Create a Sub-module](#create-a-sub-module)
+    * [Create a Widget](#create-a-widget)
     * [Gist Package](#gist-package)
 
 ### FAQs
 
-* [Error: Unable to save sub-module files](FAQs#error-unable-to-save-sub-module-files)
+* [Error: Unable to save widget files](FAQs#error-unable-to-save-widget-files)
 * [Modification not working](FAQs#modification-not-working)
 * [Events not working](FAQs#events-not-working)

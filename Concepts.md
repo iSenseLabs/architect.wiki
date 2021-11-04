@@ -8,27 +8,27 @@
 
 ## How it Works
 
-Architect provide editor to cover OpenCart MVC-ME (_Model View Controller - Modification Event_) in one sub-module; with access to all OpenCart API and work similar to regular extension.
+Architect provide editor to cover OpenCart MVC-ME (_Model View Controller - Modification Event_) in one sub-module which called a **Widget**; with access to all OpenCart API and work similar to regular extension.
 
 #### Admin
 
-- Sub-module have unique identifier code used as part of filename and database entry identification.
+- Each widget have a unique identifier code, used as part of filename and database entry identification.
 - Each editor will be saved to respected file and database. See [On Save](#on-save) section for detailed information.
-- Sub-module have tab Options used to validate sub-module publish. This option **only** affecting `controller::index()`.
-- To help development, you can use [Codetags](#codetags) to represent OpenCart API which is unique to the sub-module like class name, model access etc.
-- Tab admin controller have special method `onSave()` and `onDelete()` as an internal hook for sub-module action.
+- The widget have tab Options used to validate widget the publish. This option **only** affecting `controller::index()`.
+- To help development, you can use [Codetags](#codetags) to represent OpenCart API which is unique to the widget like class name, model access etc.
+- Tab admin controller have special method `onSave()` and `onDelete()` as an internal widget action hook.
 
 #### Front
 
-- To assign sub-module to pages, you need to assign it through OpenCart design layout.
-- The sub-module will show up on assigned layout once all filter options (editor tab Options) evaluated to true.
-- OpenCart will load Architect front module which will decide which sub-module `controller::index()` executed.
-- The sub-module modification and events will work in their respective change outside the scope of assigned layout.
+- To assign widget to pages, you need to assign it through OpenCart design layout (like any other module).
+- The widget will show up on assigned layout once all filter options (editor tab Options) evaluated to true.
+- OpenCart will load Architect front module which will decide which widget `controller::index()` executed.
+- The widget Modification and Events will work in their respective change outside the scope of assigned layout.
 
 #### Information
 
-- Modification and Event status following the sub-module status.
-- For consistency, Modification and Event `code` always replaced with prefixed sub-module identifier.
+- Modification and Event status following the widget status.
+- For consistency, Modification and Event `code` always replaced with prefixed widget identifier.
 - Empty editor or hidden editor will ensure no related file or database entry created on save.
 
 ## On Save
@@ -54,7 +54,7 @@ Architect provide editor to cover OpenCart MVC-ME (_Model View Controller - Modi
 | {model_path}              | extension/architect/`arc101`
 | {model_call}              | extension_architect_`arc101`
 | {template_path}           | extension/architect/`arc101`
-| {ocmod_name}              | Architect #1 - Sub-module name
+| {ocmod_name}              | Architect #1 - Widget name
 | {ocmod_code}              | `architect_arc101`
 | {event_class}             | ControllerExtensionArchitectEvent`arc101`
 | {event_path}              | extension/architect/event/`arc101`
