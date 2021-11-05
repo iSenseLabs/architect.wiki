@@ -26,7 +26,7 @@ The first step to create a gist is to provide a working widget to distibute.
 
 ### Gist Package
 
-- Create a new file at `**system/config/architect/**my_gist_pack.arcgist.xml`. The file extension must be **.arcgist.xml** in order to be recognized by Architect.
+- Create a new file at _system/config/architect/_`my_gist_pack.arcgist.xml`. The file extension must be **.arcgist.xml** in order to be recognized by Architect.
 - The package information tags:
     - `<name>` - the Gist package name.
     - `<version>` - the Gist version, recommended to use SemVer.
@@ -39,7 +39,7 @@ The first step to create a gist is to provide a working widget to distibute.
     - `<controller>`
     - `<model>`
     - `<template>`
-    - `<modification>` - to show the ocmod content properly, escape the `]]>` with `]]]]><![CDATA[>`.
+    - `<modification>` - see [escape modification content](https://github.com/iSenseLabs/architect/wiki/Gists#escape-the-modification-content) to show the OcMod xml correctly.
     - `<event>`
     - `<admin_controller>`
     - `<option>` - JSON format of the options.
@@ -92,7 +92,7 @@ The first step to create a gist is to provide a working widget to distibute.
 ```
 
 #### Escape the Modification Content
-- Special case for the content of tab Modification. The OcMod content `]]>` substring need to be escaped in CDATA section by replacing it with `**]]**]]><![CDATA[**>**`. See the example below or you can check the `system/config/architect/alpha.arcgist.xml` as reference.
+- Special case for the content of tab Modification. The OcMod content `]]>` substring need to be escaped in CDATA section by replacing it with `]]]]><![CDATA[>`. See the example below or you can check the `system/config/architect/alpha.arcgist.xml` as reference.
 
 ``` xml
 <!-- Before -->
