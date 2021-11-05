@@ -13,7 +13,10 @@
   <img src="img/architect_gist.png" alt="OpenCart Architect">
 </p>
 
-Gist is an easy method to share Architect widgets with others. To use a gist, click the **Insert** button in the Gist collection table which will create a new widget with predefined tab content from the Gist package.
+Gist is an easy method to share Architect widgets with others. To use a gist, click the **Insert** button in the Gist cards to create a new widget with predefined content from the Gist package.
+
+A good ready-use Gist only required you to change the new opened Widget form status and save to use it.
+
 
 ## Creating Gists
 
@@ -23,9 +26,24 @@ The first step to create a gist is to provide a working widget to distibute.
 
 ### Gist Package
 
-- Create a new file at _**system/config/architect/**_`my_gist_pack.arcgist.xml`. The file extension must be **.arcgist.xml** in order to be recognized by Architect.
-- Provide image for the Gist package with the same name of your gist file in PNG at _**image/catalog/architect/**_`my_gist_pack.png`
-- Gist package template:
+- Create a new file at `**system/config/architect/**my_gist_pack.arcgist.xml`. The file extension must be **.arcgist.xml** in order to be recognized by Architect.
+- The package information tags:
+    - `<name>` - the Gist package name.
+    - `<version>` - the Gist version, recommended to use SemVer.
+    - `<author>` - the developer name.
+    - `<link>` - the developer URL link.
+    - `<note>` - added automatically to the Widget form note, maximum of 140 characters HTML tags stripped.
+    - `<description>` - gist package description, showed up in the Gist card. Maximum of 360 characters, HTML tags `a` and `p` allowed.
+    - `<opencart>` - precise list of OpenCart supported by the Gist. The gist card show a warning if the Gist is not compatible with the site OpenCart version.
+- The tab content in the widget editor represented its own tags name:
+    - `<controller>`
+    - `<model>`
+    - `<template>`
+    - `<modification>` - to show the ocmod content properly, escape the `]]>` with `]]]]><![CDATA[>`.
+    - `<event>`
+    - `<admin_controller>`
+    - `<option>` - JSON format of the options.
+- Gist package example:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -37,6 +55,7 @@ The first step to create a gist is to provide a working widget to distibute.
 
     <note>Added to note input on creating widget.</note>
     <description>Gist description, show up on the Gist list.</description>
+    <image><![CDATA[data:image/png;base64,aW3s0m3...]]></image>
     <opencart>3.0.3.6, 3.0.3.3, ...</opencart>
 
     <controller><![CDATA[
@@ -53,7 +72,6 @@ The first step to create a gist is to provide a working widget to distibute.
 
     <modification><![CDATA[
 // Modification tab content
-// Escape the `]]>` with `]]]]><![CDATA[>`
 ]]></modification>
 
     <event><![CDATA[
@@ -73,9 +91,8 @@ The first step to create a gist is to provide a working widget to distibute.
 </architect>
 ```
 
-#### Important Notes
-- Architect Gist use one-to-one OpenCart compatibility check through `<opencart>` tags. You need to provide the list of exact OpenCart versions supported by the gist or the package will not show up on the Architect Gist list.
-- Special case for the Modification tab content, you need to escape `]]>` substring in CDATA section by replacing it with `]]]]><![CDATA[>`. See the example below or you can use system/config/architect/`alpha.arcgist.xml` as reference.
+#### Escape the Modification Content
+- Special case for the content of tab Modification. The OcMod content `]]>` substring need to be escaped in CDATA section by replacing it with `**]]**]]><![CDATA[**>**`. See the example below or you can check the `system/config/architect/alpha.arcgist.xml` as reference.
 
 ``` xml
 <!-- Before -->
