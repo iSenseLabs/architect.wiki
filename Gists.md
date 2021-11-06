@@ -1,7 +1,7 @@
 **Table of Contents**
 
 * [How to Use](#how-to-use)
-* [Gist Collec](#creating-gist)
+* [Gist Collection](#gist-collection)
 * [Creating Gist](#creating-gist)
     * [Create a widget](#create-a-widget)
     * [Gist Package](#gist-package)
