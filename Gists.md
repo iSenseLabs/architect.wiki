@@ -1,7 +1,8 @@
 **Table of Contents**
 
 * [How to Use](#how-to-use)
-* [Creating Gists](#creating-gist)
+* [Gist Collec](#creating-gist)
+* [Creating Gist](#creating-gist)
     * [Create a widget](#create-a-widget)
     * [Gist Package](#gist-package)
 
@@ -18,7 +19,11 @@ Gist is an easy method to share Architect widgets with others. To use a gist, cl
 A good ready-use Gist only required you to change the new opened Widget form status and save to use it.
 
 
-## Creating Gists
+## Gist Collection
+
+Gist package collection available at [Gist branch](https://github.com/iSenseLabs/architect/tree/gist).
+
+## Creating Gist
 
 ### Create a Widget
 
