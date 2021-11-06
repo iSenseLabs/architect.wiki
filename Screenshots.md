@@ -1,0 +1,18 @@
+
+### Widget List
+
+<p align="center">
+  <img src="img/architect-widget-list.png" alt="OpenCart Architect">
+</p>
+
+### Gist Package
+
+<p align="center">
+  <img src="img/architect-gist-card.png" alt="OpenCart Architect">
+</p>
+
+### Widget Editor
+
+<p align="center">
+  <img src="img/architect-widget-editor.png" alt="OpenCart architect editor interface">
+</p>
