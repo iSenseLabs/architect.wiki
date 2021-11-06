@@ -16,7 +16,7 @@
 ## Dashboard
 
 <p align="center">
-  <img src="img/architect_manage.png" alt="OpenCart Architect">
+  <img src="img/architect-widget-list.png" alt="OpenCart Architect">
 </p>
 
 When you visit the module setting, you will see the module dashboard which have the Manage, Gist and Help tabs.
@@ -26,7 +26,7 @@ You can start to insert new widget with **Insert** button on the top right; once
 ## Widget Editor
 
 <p align="center">
-  <img src="img/architect_editor.png" alt="OpenCart architect editor interface">
+  <img src="img/architect-widget-editor.png" alt="OpenCart architect editor interface">
 </p>
 
 > **Note:** The OpenCart API syntax used in the editor might be different depend on your OpenCart version.
