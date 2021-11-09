@@ -8,7 +8,7 @@
 ### Gist Package
 
 <p align="center">
-  <img src="img/architect-gist-card.png" alt="OpenCart Architect">
+  <img src="img/architect-gist-package.png" alt="OpenCart Architect">
 </p>
 
 ### Widget Editor

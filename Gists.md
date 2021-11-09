@@ -11,7 +11,7 @@
 ## How to Use
 
 <p align="center">
-  <img src="img/architect-gist-card.png" alt="OpenCart Architect">
+  <img src="img/architect-gist-package.png" alt="OpenCart Architect">
 </p>
 
 Gist is an easy method to share Architect widgets with others. To use a gist, click the **Insert** button in the Gist cards to create a new widget with predefined content from the Gist package.
@@ -38,7 +38,7 @@ The first step to create a gist is to provide a working widget to distibute.
     - `<author>` - the developer name.
     - `<link>` - the developer URL link.
     - `<note>` - added automatically to the Widget form note, maximum of 140 characters HTML tags stripped.
-    - `<description>` - gist package description, showed up in the Gist card. Maximum of 360 characters, HTML tags `a` and `p` allowed.
+    - `<description>` - gist package description, showed up in the Gist listing. Maximum of 360 characters, HTML tags `a` and `p` allowed.
     - `<opencart>` - precise list of OpenCart supported by the Gist. The gist card show a warning if the Gist is not compatible with the site OpenCart version.
 - The tab content in the widget editor represented its own tags name:
     - `<controller>`
