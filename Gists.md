@@ -11,7 +11,7 @@
 ## How to Use
 
 <p align="center">
-  <img src="img/architect-gist-package.png" alt="OpenCart Architect">
+  <img src="img/architect-gist-package-list.png" alt="OpenCart Architect">
 </p>
 
 Gist is an easy method to share Architect widgets with others. To use a gist, click the **Insert** button in the Gist cards to create a new widget with predefined content from the Gist package.
