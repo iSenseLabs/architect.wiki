@@ -7,6 +7,8 @@
 
 ### Gist Package
 
+Future update and new Gist package available at [Gist Collection](https://github.com/iSenseLabs/architect/tree/gist).
+
 <p align="center">
   <img src="img/architect-gist-package-list.png" alt="OpenCart Architect">
 </p>
